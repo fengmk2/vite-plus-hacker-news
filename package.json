@@ -1,0 +1,19 @@
+{
+  "name": "vite-plus-hacker-news",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "ready": "vite fmt && vite lint --type-aware && vite run test -r && vite run build -r",
+    "dev": "vite run web#dev",
+    "dev:server": "vite run server#dev",
+    "dev:all": "vite run dev -r"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "vite-plus": "catalog:"
+  },
+  "packageManager": "pnpm@10.28.1"
+}
